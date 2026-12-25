@@ -1,11 +1,3 @@
-<html>
-<head>
-  <style>
-    h1{
-      color: #aa00aa
-      }
-  </style>
-</head>
 <h1>Hi there!</h1>
 <h2>You came here for an adventure?</h2>
 <p>
@@ -19,4 +11,3 @@
   
   I am currently learning C and memory management.
 </p>
-</html>
